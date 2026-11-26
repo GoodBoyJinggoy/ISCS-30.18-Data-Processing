@@ -161,6 +161,9 @@ z <- (k-(n*.5))/sqrt(n*0.5*0.5) #reject H0
 # H1: p < 0.5 (one-tailed)
 # acceptance region: -1.64 < z
 
+mean(nat_cleaned$english_mps)
+mean(nat_cleaned$filipino_mps)
+
 nat_ms = (nat_cleaned$english_mps/2) + (nat_cleaned$filipino_mps/2)
 hist(nat_ms)
 n <- sum(nat_cleaned$n_test_takers)
